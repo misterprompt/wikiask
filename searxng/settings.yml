@@ -1,0 +1,94 @@
+# SearXNG Settings - WikiAsk Private Instance
+# See https://docs.searxng.org/admin/settings/settings.html
+
+use_default_settings: true
+
+general:
+  instance_name: "WikiAsk Search"
+  debug: false
+
+search:
+  safe_search: 2  # 0=off, 1=moderate, 2=strict
+  autocomplete: ""
+  default_lang: "fr-FR"
+  formats:
+    - html
+    - json
+
+server:
+  secret_key: "ultrasecretkeywikiask12345"
+  limiter: false
+  image_proxy: false
+  http_protocol_version: "1.1"
+  method: "GET"
+  base_url: "https://wikiask-searxng.fly.dev"
+
+# Request settings
+outgoing:
+  request_timeout: 8.0
+  max_request_timeout: 15.0
+  pool_connections: 100
+  pool_maxsize: 50
+
+# Enable MANY search engines for 30+ results
+engines:
+  # Google (primary)
+  - name: google
+    engine: google
+    shortcut: g
+    disabled: false
+  
+  # Bing
+  - name: bing
+    engine: bing
+    shortcut: b
+    disabled: false
+  
+  # DuckDuckGo
+  - name: duckduckgo
+    engine: duckduckgo
+    shortcut: ddg
+    disabled: false
+  
+  # Qwant (French search engine)
+  - name: qwant
+    engine: qwant
+    shortcut: qw
+    disabled: false
+  
+  # Brave
+  - name: brave
+    engine: brave
+    shortcut: br
+    disabled: false
+  
+  # Yahoo
+  - name: yahoo
+    engine: yahoo
+    shortcut: yh
+    disabled: false
+  
+  # Mojeek
+  - name: mojeek
+    engine: mojeek
+    shortcut: mj
+    disabled: false
+  
+  # Wikipedia FR
+  - name: wikipedia
+    engine: wikipedia
+    shortcut: wp
+    disabled: false
+    language: fr
+  
+  # Wikidata
+  - name: wikidata
+    engine: wikidata
+    shortcut: wd
+    disabled: false
+  
+  # Startpage
+  - name: startpage
+    engine: startpage
+    shortcut: sp
+    disabled: false

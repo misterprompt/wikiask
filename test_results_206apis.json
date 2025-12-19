@@ -1,0 +1,410 @@
+[
+  {
+    "query": "bitcoin prix kraken",
+    "category": "crypto",
+    "success": true,
+    "duration": 0.38,
+    "apis_successful": 5,
+    "results_count": 5
+  },
+  {
+    "query": "ethereum bitfinex",
+    "category": "crypto",
+    "success": true,
+    "duration": 1.76,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "crypto market coinpaprika",
+    "category": "crypto",
+    "success": true,
+    "duration": 0.98,
+    "apis_successful": 5,
+    "results_count": 5
+  },
+  {
+    "query": "solana kucoin",
+    "category": "crypto",
+    "success": true,
+    "duration": 0.4,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "news guardian uk",
+    "category": "news",
+    "success": true,
+    "duration": 0.74,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "new york times usa",
+    "category": "news",
+    "success": true,
+    "duration": 1.09,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "breaking world news",
+    "category": "news",
+    "success": true,
+    "duration": 0.53,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "tech news today",
+    "category": "news",
+    "success": true,
+    "duration": 1.08,
+    "apis_successful": 4,
+    "results_count": 4
+  },
+  {
+    "query": "weather forecast paris",
+    "category": "weather",
+    "success": true,
+    "duration": 0.44,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "meteo tomorrow lyon",
+    "category": "weather",
+    "success": true,
+    "duration": 0.2,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "climate historical data",
+    "category": "weather",
+    "success": true,
+    "duration": 0.61,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "clinical trial cancer",
+    "category": "health",
+    "success": true,
+    "duration": 0.26,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "drug interaction aspirin",
+    "category": "health",
+    "success": true,
+    "duration": 1.88,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "who health statistics",
+    "category": "health",
+    "success": true,
+    "duration": 1.38,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "rxnorm prescription medication",
+    "category": "health",
+    "success": true,
+    "duration": 0.25,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "job emploi developer",
+    "category": "jobs",
+    "success": true,
+    "duration": 0.74,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "remote télétravail work",
+    "category": "jobs",
+    "success": true,
+    "duration": 0.72,
+    "apis_successful": 4,
+    "results_count": 4
+  },
+  {
+    "query": "career offre france",
+    "category": "jobs",
+    "success": true,
+    "duration": 0.59,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "court law case",
+    "category": "legal",
+    "success": true,
+    "duration": 0.65,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "french loi droit",
+    "category": "legal",
+    "success": true,
+    "duration": 0.06,
+    "apis_successful": 0,
+    "results_count": 0
+  },
+  {
+    "query": "eu regulation directive",
+    "category": "legal",
+    "success": true,
+    "duration": 1.25,
+    "apis_successful": 0,
+    "results_count": 0
+  },
+  {
+    "query": "mars planet nasa",
+    "category": "astronomy",
+    "success": true,
+    "duration": 1.2,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "exoplanet habitable",
+    "category": "astronomy",
+    "success": true,
+    "duration": 2.13,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "satellite starlink orbit",
+    "category": "astronomy",
+    "success": true,
+    "duration": 1.66,
+    "apis_successful": 6,
+    "results_count": 6
+  },
+  {
+    "query": "coursera mooc course",
+    "category": "education",
+    "success": true,
+    "duration": 0.89,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "wolfram math calculate",
+    "category": "education",
+    "success": true,
+    "duration": 0.75,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "udemy tutorial video",
+    "category": "education",
+    "success": true,
+    "duration": 0.5,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "steam pc game",
+    "category": "gaming",
+    "success": true,
+    "duration": 0.74,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "free game f2p mmo",
+    "category": "gaming",
+    "success": true,
+    "duration": 0.53,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "deal promo discount",
+    "category": "gaming",
+    "success": true,
+    "duration": 0.27,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "protein gene biology",
+    "category": "science",
+    "success": true,
+    "duration": 2.05,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "chemistry molecule compound",
+    "category": "science",
+    "success": true,
+    "duration": 0.51,
+    "apis_successful": 0,
+    "results_count": 0
+  },
+  {
+    "query": "species biodiversity taxonomy",
+    "category": "science",
+    "success": true,
+    "duration": 0.27,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "music song artist lastfm",
+    "category": "music",
+    "success": true,
+    "duration": 0.77,
+    "apis_successful": 6,
+    "results_count": 6
+  },
+  {
+    "query": "lyrics paroles genius",
+    "category": "music",
+    "success": true,
+    "duration": 0.08,
+    "apis_successful": 0,
+    "results_count": 0
+  },
+  {
+    "query": "concert live setlist",
+    "category": "music",
+    "success": true,
+    "duration": 0.4,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "mastodon fediverse toot",
+    "category": "social",
+    "success": true,
+    "duration": 1.69,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "lemmy reddit community",
+    "category": "social",
+    "success": true,
+    "duration": 2.03,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "recipe nutrition diet",
+    "category": "food",
+    "success": true,
+    "duration": 1.3,
+    "apis_successful": 3,
+    "results_count": 3
+  },
+  {
+    "query": "beer bière craft brewery",
+    "category": "food",
+    "success": true,
+    "duration": 1.58,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "travel voyage destination",
+    "category": "travel",
+    "success": true,
+    "duration": 0.18,
+    "apis_successful": 0,
+    "results_count": 0
+  },
+  {
+    "query": "flight vol airplane",
+    "category": "travel",
+    "success": true,
+    "duration": 1.13,
+    "apis_successful": 4,
+    "results_count": 4
+  },
+  {
+    "query": "car voiture vehicle specs",
+    "category": "automotive",
+    "success": true,
+    "duration": 0.34,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "fuel mpg consumption",
+    "category": "automotive",
+    "success": true,
+    "duration": 0.78,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "virus malware scan safe",
+    "category": "security",
+    "success": true,
+    "duration": 0.38,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "url phishing security",
+    "category": "security",
+    "success": true,
+    "duration": 0.74,
+    "apis_successful": 1,
+    "results_count": 1
+  },
+  {
+    "query": "ebay auction buy sell",
+    "category": "ecommerce",
+    "success": true,
+    "duration": 0.61,
+    "apis_successful": 0,
+    "results_count": 0
+  },
+  {
+    "query": "etsy handmade craft",
+    "category": "ecommerce",
+    "success": true,
+    "duration": 0.18,
+    "apis_successful": 0,
+    "results_count": 0
+  },
+  {
+    "query": "eurostat eu statistics",
+    "category": "government",
+    "success": true,
+    "duration": 0.52,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "oecd economics development",
+    "category": "government",
+    "success": true,
+    "duration": 0.4,
+    "apis_successful": 2,
+    "results_count": 2
+  },
+  {
+    "query": "uk government britain",
+    "category": "government",
+    "success": true,
+    "duration": 0.49,
+    "apis_successful": 5,
+    "results_count": 5
+  }
+]

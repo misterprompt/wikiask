@@ -1,0 +1,60 @@
+﻿
+============================================================
+python : Traceback (most recent 
+call last):
+Au caractère Ligne:1 : 1
++ python 
+backend/diagnostic_complet.py 
+2>&1 | Out-File -Encoding utf8 d 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~
+    + CategoryInfo          : Not 
+   Specified: (Traceback (most r  
+  ecent call last)::String) [],   
+  RemoteException
+    + FullyQualifiedErrorId : Nat 
+   iveCommandError
+ 
+  File "D:\moteur israelien\backen
+d\diagnostic_complet.py", line 
+216, in <module>
+    asyncio.run(main())
+  File "C:\Users\8888v\AppData\Loc
+al\Programs\Python\Python312\Lib\a
+syncio\runners.py", line 195, in 
+run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\8888v\AppData\Loc
+al\Programs\Python\Python312\Lib\a
+syncio\runners.py", line 118, in 
+run
+    return self._loop.run_until_co
+mplete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^
+  File "C:\Users\8888v\AppData\Loc
+al\Programs\Python\Python312\Lib\a
+syncio\base_events.py", line 691, 
+in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\moteur israelien\backen
+d\diagnostic_complet.py", line 
+52, in main
+    print("\U0001f52c DIAGNOSTIC 
+COMPLET DU BACKEND WIKIASK")
+  File "C:\Users\8888v\AppData\Loc
+al\Programs\Python\Python312\Lib\e
+ncodings\cp1252.py", line 19, in 
+encode
+    return codecs.charmap_encode(i
+nput,self.errors,encoding_table)[0
+]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' 
+codec can't encode character 
+'\U0001f52c' in position 0: 
+character maps to <undefined>

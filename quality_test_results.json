@@ -1,0 +1,152 @@
+{
+  "timestamp": "2025-12-16T17:08:29.598628",
+  "deep_search_results": [
+    {
+      "question": "Qu'est-ce que l'intelligence artificielle ?",
+      "success": true,
+      "synthesis_preview": "## 🎯 L'Essentiel en 30 Secondes\nL'intelligence artificielle (IA) est comme un robot cérébral qui apprend à faire des tâches intelligentes, comme reconnaître des visages ou jouer aux échecs. Ce n'est pas une conscience, mais un outil puissant qui imite certaines capacités humaines.\n\n## 📖 Explication Détaillée\n- **Point clé 1: L'IA, c'est comme un apprenti très rapide**\nImagine un apprenti qui apprend à reconnaître des chats. Tu lui montres des milliers de photos de chats, et il finit par comprend",
+      "synthesis_length": 2639,
+      "sources_count": 59,
+      "elapsed_ms": 43702,
+      "quality": {
+        "word_count": 457,
+        "char_count": 2639,
+        "has_structure": true,
+        "has_sources": true,
+        "has_emoji": true,
+        "readability_score": 100,
+        "issues": []
+      }
+    },
+    {
+      "question": "How does photosynthesis work?",
+      "success": true,
+      "synthesis_preview": "## 🎯 L'Essentiel en 30 Secondes\nLa photosynthèse, c'est comme une cuisine verte! Les plantes transforment la lumière du soleil, l'eau et le CO2 en sucre (leur nourriture) et en oxygène. Imagine une usine minuscule dans les feuilles qui fabrique de l'énergie avec de la lumière!\n\n## 📖 Explication Détaillée\n- **Point clé 1: La recette magique** [Source 20]\n  Les plantes ont des usines microscopiques appelées chloroplastes (comme des petites cuisines). À l'intérieur, la chlorophylle (une molécule ve",
+      "synthesis_length": 2324,
+      "sources_count": 83,
+      "elapsed_ms": 46721,
+      "quality": {
+        "word_count": 364,
+        "char_count": 2324,
+        "has_structure": true,
+        "has_sources": true,
+        "has_emoji": true,
+        "readability_score": 100,
+        "issues": []
+      }
+    },
+    {
+      "question": "Quels sont les bienfaits du sport sur la sante ?",
+      "success": true,
+      "synthesis_preview": "## 🎯 L'Essentiel en 30 Secondes\nLe sport, c'est comme un super-héros pour ton corps! Il renforce tes muscles, booste ton cœur et ton humeur. Les chercheurs ont montré qu'il aide à prévenir les maladies et à mieux gérer le stress [15][24].\n\n## 📖 Explication Détaillée\n- **Point clé 1: Le sport, un bouclier contre les maladies**\n  Imagine ton corps comme une forteresse. Le sport construit des murs solides pour te protéger. Il réduit les risques de maladies comme le diabète ou les problèmes cardiaqu",
+      "synthesis_length": 2309,
+      "sources_count": 70,
+      "elapsed_ms": 39326,
+      "quality": {
+        "word_count": 398,
+        "char_count": 2309,
+        "has_structure": true,
+        "has_sources": true,
+        "has_emoji": true,
+        "readability_score": 100,
+        "issues": []
+      }
+    },
+    {
+      "question": "What is the theory of relativity?",
+      "success": true,
+      "synthesis_preview": "## 🎯 L'Essentiel en 30 Secondes\nLa théorie de la relativité, c'est comme un GPS ultra-précis pour l'univers. Elle explique que le temps et l'espace ne sont pas fixes, mais changent selon ta vitesse et la gravité. Imagine que tu es dans un train : si tu mesures le temps, il passera plus lentement pour quelqu'un à l'extérieur ! Cette théorie a révolutionné notre compréhension de l'univers.\n\n## 📖 Explication Détaillée\n- **Point clé 1 : Le temps n'est pas absolu** [Source 27]\n  Imagine que tu es dan",
+      "synthesis_length": 2279,
+      "sources_count": 63,
+      "elapsed_ms": 41340,
+      "quality": {
+        "word_count": 397,
+        "char_count": 2279,
+        "has_structure": true,
+        "has_sources": true,
+        "has_emoji": true,
+        "readability_score": 100,
+        "issues": []
+      }
+    },
+    {
+      "question": "Comment fonctionne le systeme immunitaire ?",
+      "success": true,
+      "synthesis_preview": "## 🎯 L'Essentiel en 30 Secondes\nTon système immunitaire est comme une armée de super-héros dans ton corps. Il identifie et combat les intrus comme les virus et les bactéries. Il se souvient aussi des ennemis qu'il a déjà combattus pour te protéger plus vite la prochaine fois.\n\n## 📖 Explication Détaillée\n### Point clé 1 : Les soldats de ton corps [Source 30]\nTon système immunitaire est composé de différentes cellules, comme les globules blancs (les soldats). Certains sont des \"reconnaisseurs\" qui",
+      "synthesis_length": 2566,
+      "sources_count": 69,
+      "elapsed_ms": 50301,
+      "quality": {
+        "word_count": 405,
+        "char_count": 2566,
+        "has_structure": true,
+        "has_sources": true,
+        "has_emoji": true,
+        "readability_score": 100,
+        "issues": []
+      }
+    }
+  ],
+  "pdf_results": [
+    {
+      "question": "What are renewable energy sources?",
+      "success": true,
+      "report_length": 10748,
+      "report_preview": "# Comprehensive Report on Renewable Energy Sources\n\n## Executive Summary\n\nThis report provides an in-depth analysis of renewable energy sources, their types, benefits, challenges, and future prospects. Based on extensive research utilizing over 60 APIs, this report aims to present a holistic view of the current state and potential of renewable energy sources.\n\n## Table of Contents\n1. [Introduction](#introduction)\n2. [Types of Renewable Energy Sources](#types-of-renewable-energy-sources)\n   - [So",
+      "pdf_available": true,
+      "pdf_size_kb": 9.3,
+      "pdf_saved": true,
+      "sources_count": 0,
+      "elapsed_seconds": 51.8,
+      "quality": {
+        "word_count": 1441,
+        "char_count": 10748,
+        "has_structure": true,
+        "has_sources": true,
+        "has_emoji": false,
+        "readability_score": 90,
+        "issues": []
+      }
+    },
+    {
+      "question": "Qu'est-ce que le rechauffement climatique ?",
+      "success": true,
+      "report_length": 9473,
+      "report_preview": "# Rapport Exhaustif sur le Réchauffement Climatique\n\n## Introduction\n\nLe réchauffement climatique est l'une des préoccupations environnementales les plus pressantes de notre époque. Ce rapport vise à fournir une analyse approfondie et ultra-complète du phénomène, en s'appuyant sur des données issues de plus de 60 APIs spécialisées. Nous aborderons les causes, les impacts, les tendances actuelles, ainsi que les solutions potentielles pour atténuer ce phénomène.\n\n## 1. Définition et Mécanismes du ",
+      "pdf_available": true,
+      "pdf_size_kb": 9.7,
+      "pdf_saved": true,
+      "sources_count": 0,
+      "elapsed_seconds": 54.7,
+      "quality": {
+        "word_count": 1301,
+        "char_count": 9473,
+        "has_structure": true,
+        "has_sources": false,
+        "has_emoji": true,
+        "readability_score": 80,
+        "issues": []
+      }
+    },
+    {
+      "question": "How do vaccines work?",
+      "success": true,
+      "report_length": 8027,
+      "report_preview": "# **Comprehensive Report on How Vaccines Work: A Scientific and Analytical Overview**\n\n## **1. Introduction**\n\n### **1.1 Background and Context**\nVaccines have been a cornerstone of public health, significantly reducing the incidence of infectious diseases worldwide. The global impact of vaccines is undeniable, with diseases like smallpox eradicated and others like polio nearly eliminated. Understanding how vaccines work is crucial for appreciating their role in disease prevention and public hea",
+      "pdf_available": true,
+      "pdf_size_kb": 8.1,
+      "pdf_saved": true,
+      "sources_count": 0,
+      "elapsed_seconds": 59.2,
+      "quality": {
+        "word_count": 1083,
+        "char_count": 8027,
+        "has_structure": true,
+        "has_sources": false,
+        "has_emoji": false,
+        "readability_score": 70,
+        "issues": []
+      }
+    }
+  ]
+}

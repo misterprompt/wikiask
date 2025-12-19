@@ -1,0 +1,2 @@
+file 'd:/moteur israelien/temp_heygen/avatar_video_intro.mp4'
+file 'd:/moteur israelien/temp_heygen/avatar_video_outro.mp4'

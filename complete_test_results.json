@@ -1,0 +1,174 @@
+{
+  "timestamp": "2025-12-16T17:37:33.853796",
+  "total": 21,
+  "success": 21,
+  "failed": 0,
+  "success_rate": "100.0%",
+  "results": [
+    {
+      "name": "health",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 670,
+      "has_expected_keys": true,
+      "response_length": 101
+    },
+    {
+      "name": "ask_simple",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 16312,
+      "has_expected_keys": true,
+      "response_length": 4521
+    },
+    {
+      "name": "search_v6",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 3629,
+      "has_expected_keys": true,
+      "response_length": 2775
+    },
+    {
+      "name": "ai_analysis",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 2626,
+      "has_expected_keys": true,
+      "response_length": 8117
+    },
+    {
+      "name": "weather",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 14140,
+      "has_expected_keys": true,
+      "response_length": 4695
+    },
+    {
+      "name": "crypto",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 8123,
+      "has_expected_keys": true,
+      "response_length": 4690
+    },
+    {
+      "name": "news",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 14341,
+      "has_expected_keys": true,
+      "response_length": 7301
+    },
+    {
+      "name": "finance",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 15873,
+      "has_expected_keys": true,
+      "response_length": 6444
+    },
+    {
+      "name": "cinema",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 12353,
+      "has_expected_keys": true,
+      "response_length": 4383
+    },
+    {
+      "name": "sports",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 10065,
+      "has_expected_keys": true,
+      "response_length": 3665
+    },
+    {
+      "name": "travel",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 13043,
+      "has_expected_keys": true,
+      "response_length": 5405
+    },
+    {
+      "name": "food",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 9268,
+      "has_expected_keys": true,
+      "response_length": 4048
+    },
+    {
+      "name": "tech",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 13223,
+      "has_expected_keys": true,
+      "response_length": 5486
+    },
+    {
+      "name": "health_question",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 11011,
+      "has_expected_keys": true,
+      "response_length": 4939
+    },
+    {
+      "name": "science",
+      "success": true,
+      "status": 200,
+      "elapsed_ms": 14610,
+      "has_expected_keys": true,
+      "response_length": 5508
+    },
+    {
+      "type": "deep_search",
+      "query": "Avantages energie solaire",
+      "success": true,
+      "elapsed_ms": 52668,
+      "synthesis_length": 2436,
+      "sources_count": 77
+    },
+    {
+      "type": "deep_search",
+      "query": "How does blockchain work",
+      "success": true,
+      "elapsed_ms": 41671,
+      "synthesis_length": 2524,
+      "sources_count": 97
+    },
+    {
+      "type": "deep_search",
+      "query": "Impact reseaux sociaux",
+      "success": true,
+      "elapsed_ms": 50438,
+      "synthesis_length": 2526,
+      "sources_count": 108
+    },
+    {
+      "type": "chat",
+      "message": "Bonjour, comment ca va?",
+      "success": true,
+      "elapsed_ms": 3874,
+      "response_length": 370
+    },
+    {
+      "type": "chat",
+      "message": "Explique moi la gravite",
+      "success": true,
+      "elapsed_ms": 7515,
+      "response_length": 654
+    },
+    {
+      "type": "chat",
+      "message": "Merci pour tes explications",
+      "success": true,
+      "elapsed_ms": 3608,
+      "response_length": 351
+    }
+  ]
+}

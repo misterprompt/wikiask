@@ -1,0 +1,110 @@
+{
+  "crypto": {
+    "avg": 0.379,
+    "min": 0.323,
+    "max": 0.466,
+    "tests": 3
+  },
+  "news": {
+    "avg": 0.414,
+    "min": 0.316,
+    "max": 0.607,
+    "tests": 3
+  },
+  "weather": {
+    "avg": 0.34,
+    "min": 0.216,
+    "max": 0.492,
+    "tests": 3
+  },
+  "health": {
+    "avg": 1.212,
+    "min": 0.648,
+    "max": 1.689,
+    "tests": 3
+  },
+  "finance": {
+    "avg": 0.316,
+    "min": 0.184,
+    "max": 0.539,
+    "tests": 3
+  },
+  "science": {
+    "avg": 0.739,
+    "min": 0.287,
+    "max": 1.642,
+    "tests": 3
+  },
+  "tech": {
+    "avg": 0.582,
+    "min": 0.083,
+    "max": 1.565,
+    "tests": 3
+  },
+  "entertainment": {
+    "avg": 0.197,
+    "min": 0.178,
+    "max": 0.216,
+    "tests": 3
+  },
+  "food": {
+    "avg": 0.25,
+    "min": 0.165,
+    "max": 0.341,
+    "tests": 3
+  },
+  "sports": {
+    "avg": 0.562,
+    "min": 0.335,
+    "max": 0.936,
+    "tests": 3
+  },
+  "education": {
+    "avg": 1.443,
+    "min": 0.956,
+    "max": 1.838,
+    "tests": 3
+  },
+  "travel": {
+    "avg": 0.264,
+    "min": 0.241,
+    "max": 0.299,
+    "tests": 3
+  },
+  "music": {
+    "avg": 0.529,
+    "min": 0.375,
+    "max": 0.751,
+    "tests": 3
+  },
+  "jobs": {
+    "avg": 0.646,
+    "min": 0.435,
+    "max": 0.909,
+    "tests": 3
+  },
+  "legal": {
+    "avg": 1.004,
+    "min": 0.616,
+    "max": 1.729,
+    "tests": 3
+  },
+  "gaming": {
+    "avg": 0.532,
+    "min": 0.255,
+    "max": 0.895,
+    "tests": 3
+  },
+  "social": {
+    "avg": 2.451,
+    "min": 2.196,
+    "max": 2.86,
+    "tests": 3
+  },
+  "government": {
+    "avg": 5.353,
+    "min": 5.094,
+    "max": 5.851,
+    "tests": 3
+  }
+}

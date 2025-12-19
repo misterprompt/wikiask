@@ -1,0 +1,34 @@
+[build]
+  base = "frontend"
+  command = "npm install && npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "20"
+  NEXT_TELEMETRY_DISABLED = "1"
+  CI = "false"
+  NPM_FLAGS = "--force"
+
+# Headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# SSE Streaming headers
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Cache-Control = "no-cache, no-store"
+    X-Accel-Buffering = "no"
+    Connection = "keep-alive"
+
+# Redirects for API - SSE compatible
+[[redirects]]
+  from = "/api/*"
+  to = "https://universal-api-hub.fly.dev/api/:splat"
+  status = 200
+  force = true
+  headers = {X-Accel-Buffering = "no", Cache-Control = "no-cache"}

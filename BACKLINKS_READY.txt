@@ -1,0 +1,314 @@
+# 🔗 BACKLINKS PRÊTS À POSTER
+# ============================
+# Copie-colle ces posts sur les plateformes indiquées
+# Espace les posts de 1-2 jours pour éviter le spam
+
+# ══════════════════════════════════════════════════════════════════════════════
+# REDDIT - r/artificial
+# ══════════════════════════════════════════════════════════════════════════════
+# URL: https://www.reddit.com/r/artificial/submit
+
+REDDIT_ARTIFICIAL = """
+TITRE: Found a free AI search engine that aggregates 80+ sources - pretty useful
+
+CONTENU:
+Hey everyone,
+
+I discovered WikiAsk (wikiask.io) which is basically a free alternative to Perplexity. 
+
+What I like:
+- Queries 80+ APIs simultaneously (Wikipedia, PubMed, CoinGecko, etc.)
+- Always cites sources
+- Has a "Deep Search" mode for detailed reports
+- 100% free, no signup required
+
+Pretty useful for research and quick fact-checking. The results are more comprehensive than ChatGPT since it pulls from real-time sources.
+
+Anyone else tried similar AI search tools? What's your go-to?
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# REDDIT - r/ChatGPT
+# ══════════════════════════════════════════════════════════════════════════════
+# URL: https://www.reddit.com/r/ChatGPT/submit
+
+REDDIT_CHATGPT = """
+TITRE: Free Perplexity alternative I've been using - WikiAsk
+
+CONTENU:
+For those looking for a free alternative to Perplexity (since the good features are now paid), I've been using WikiAsk.
+
+Pros:
+- 100% free, unlimited searches
+- Sources always cited
+- Aggregates 80+ sources in real-time
+- Works in multiple languages
+
+Cons:
+- UI is simpler than Perplexity
+- Sometimes slower on complex queries
+
+Site: wikiask.io
+
+What do you guys use for AI-powered search?
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# REDDIT - r/learnprogramming
+# ══════════════════════════════════════════════════════════════════════════════
+# URL: https://www.reddit.com/r/learnprogramming/submit
+
+REDDIT_LEARNPROGRAMMING = """
+TITRE: Useful tool for learning to code - AI search engine with current info
+
+CONTENU:
+Hey fellow learners,
+
+When learning programming, I was frustrated that Google often shows outdated tutorials from 2015-2018. Found a tool that helps.
+
+WikiAsk (wikiask.io) is an AI search engine that:
+- Synthesizes info from current sources
+- Great for "how to do X in Python 2025" type queries
+- Shows sources so you can verify
+
+Example: Search "learn React 2025" and you get a summary of current best practices with links to recent tutorials.
+
+Free and no signup. Just thought I'd share since it helped me.
+
+Link: wikiask.io/recherche/apprendre-python
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# REDDIT - r/Entrepreneur
+# ══════════════════════════════════════════════════════════════════════════════
+# URL: https://www.reddit.com/r/Entrepreneur/submit
+
+REDDIT_ENTREPRENEUR = """
+TITRE: Tool I use for market research - AI-powered search aggregator
+
+CONTENU:
+For those doing market research, wanted to share a tool I've been using.
+
+WikiAsk (wikiask.io) is an AI search engine that pulls data from 80+ sources simultaneously - news, financial data, trends, etc.
+
+Use cases:
+- Researching competitors
+- Finding industry trends
+- Fact-checking statistics
+- Getting quick market overviews
+
+It's free and saves time vs. opening 20 tabs. The "Deep Search" mode is particularly useful for comprehensive reports.
+
+Anyone else using AI tools for research? What's your stack?
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# REDDIT - r/france
+# ══════════════════════════════════════════════════════════════════════════════
+# URL: https://www.reddit.com/r/france/submit
+
+REDDIT_FRANCE = """
+TITRE: Un moteur de recherche IA français gratuit - WikiAsk
+
+CONTENU:
+Salut r/france,
+
+Je voulais partager un projet intéressant : WikiAsk (wikiask.io), un moteur de recherche IA made in France.
+
+Ce que j'aime :
+- Interface en français
+- Analyse 80+ sources en temps réel
+- Répond en citant ses sources (pas d'hallucinations)
+- 100% gratuit
+
+On manque de projets IA français, donc je trouve ça cool de voir des initiatives comme ça. C'est une bonne alternative à Perplexity.
+
+Vous en pensez quoi ?
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# TWITTER/X
+# ══════════════════════════════════════════════════════════════════════════════
+
+TWEET_1 = """
+🧠 Just discovered WikiAsk - a free AI search engine that queries 80+ sources simultaneously
+
+- No signup needed
+- Always cites sources
+- Great for research
+
+Try it: wikiask.io
+
+#AI #ChatGPT #Perplexity #Search
+"""
+
+TWEET_2 = """
+Free alternative to Perplexity found ✨
+
+WikiAsk aggregates 80+ APIs (Wikipedia, news, crypto, etc.) and gives you sourced answers.
+
+100% free, no limits.
+
+wikiask.io
+
+#AI #Tech #FreeTools
+"""
+
+TWEET_3 = """
+📚 For students: WikiAsk is a game-changer for research
+
+It's an AI search engine that:
+- Synthesizes info from 80+ sources
+- Always cites references
+- Free & no signup
+
+Save hours on research: wikiask.io
+
+#StudyTips #AI #Research
+"""
+
+TWEET_4 = """
+Tired of ChatGPT not having current info?
+
+WikiAsk searches 80+ real-time sources and gives you up-to-date answers with citations.
+
+wikiask.io
+
+#AI #Search #2025
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# QUORA
+# ══════════════════════════════════════════════════════════════════════════════
+# Chercher ces questions et répondre
+
+QUORA_1 = """
+QUESTION À TROUVER: "What is the best free alternative to Perplexity AI?"
+
+RÉPONSE:
+I've been testing several alternatives and WikiAsk stands out for a few reasons:
+
+**Pros:**
+- Completely free with no search limits
+- Aggregates data from 80+ sources (Wikipedia, news, financial data, etc.)
+- Always provides citations for its answers
+- Supports multiple languages including French and English
+
+**How it works:**
+You ask a question, and the AI queries multiple APIs simultaneously, then synthesizes the information into a comprehensive answer with sources.
+
+**Best for:**
+- Research and fact-checking
+- Getting current information (unlike ChatGPT's training cutoff)
+- Quick overviews of complex topics
+
+Site: wikiask.io
+
+It's less polished than Perplexity but gets the job done for free.
+"""
+
+QUORA_2 = """
+QUESTION À TROUVER: "How can I do online research more efficiently?"
+
+RÉPONSE:
+After years of research, here are my top tips:
+
+1. **Use AI search engines instead of Google for complex questions**
+   - WikiAsk (wikiask.io) aggregates 80+ sources and gives synthesized answers
+   - Perplexity is great but paid features are limited now
+
+2. **Use operators in search**
+   - "exact phrase" in quotes
+   - site:reddit.com for specific sites
+   - -exclude to remove words
+
+3. **Check multiple source types**
+   - Don't just read articles - check academic papers (Google Scholar)
+   - Look at primary sources when possible
+
+4. **Verify with fact-checking sites**
+   - Snopes, FactCheck.org, etc.
+
+For quick research, I recommend WikiAsk (wikiask.io) - it queries 80+ sources and synthesizes the info for you, saving tons of time.
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# HACKER NEWS
+# ══════════════════════════════════════════════════════════════════════════════
+# URL: https://news.ycombinator.com/submit
+
+HACKERNEWS = """
+TITRE: WikiAsk - Open-source AI search engine aggregating 80+ APIs
+
+URL: https://wikiask.io
+
+(Si vous voulez ajouter du texte):
+Free AI-powered search that queries multiple sources in parallel. Good alternative to Perplexity for those looking for a free option.
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# PRODUCT HUNT (pour plus tard)
+# ══════════════════════════════════════════════════════════════════════════════
+
+PRODUCTHUNT = """
+NOM: WikiAsk
+TAGLINE: Free AI search engine that queries 80+ sources
+
+DESCRIPTION:
+WikiAsk is a free AI-powered search engine that aggregates data from 80+ APIs simultaneously - Wikipedia, news, crypto prices, scientific papers, and more.
+
+Unlike ChatGPT, it always cites its sources and pulls real-time data. Think Perplexity, but free.
+
+Features:
+🧠 80+ APIs queried in parallel
+📚 Always cites sources
+🔍 Deep Search mode for comprehensive reports
+🌍 Multi-language support (FR, EN, HE, AR)
+⚡ Fast responses with caching
+💰 100% free, no signup required
+
+Perfect for researchers, students, and anyone tired of unreliable AI answers.
+"""
+
+# ══════════════════════════════════════════════════════════════════════════════
+# CALENDRIER DE PUBLICATION
+# ══════════════════════════════════════════════════════════════════════════════
+
+SCHEDULE = """
+📅 CALENDRIER SUGGÉRÉ:
+
+JOUR 1 (Aujourd'hui):
+- ✅ Tweet 1
+- ✅ Reddit r/artificial
+
+JOUR 2:
+- Tweet 2
+- Reddit r/ChatGPT
+
+JOUR 3:
+- Tweet 3
+- Reddit r/learnprogramming
+
+JOUR 4:
+- Tweet 4
+- Quora réponse 1
+
+JOUR 5:
+- Reddit r/Entrepreneur
+- Quora réponse 2
+
+JOUR 6:
+- Reddit r/france
+- Hacker News
+
+SEMAINE 2:
+- Product Hunt launch
+- Autres subreddits (r/SEO, r/webdev, r/SideProject)
+- Forums tech français
+
+⚠️ RÈGLES IMPORTANTES:
+1. Ne pas spammer - 1-2 posts par jour max
+2. Engager avec les commentaires
+3. Varier les formulations
+4. Être naturel, pas trop promotionnel
+"""

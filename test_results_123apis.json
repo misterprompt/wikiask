@@ -1,0 +1,322 @@
+[
+  {
+    "query": "binance bitcoin",
+    "success": true,
+    "duration": 0.34,
+    "apis_called": 0,
+    "apis_successful": 3,
+    "results_count": 3,
+    "category": "crypto_binance",
+    "type": "new"
+  },
+  {
+    "query": "trading ethereum",
+    "success": true,
+    "duration": 0.6,
+    "apis_called": 0,
+    "apis_successful": 2,
+    "results_count": 2,
+    "category": "crypto_binance",
+    "type": "new"
+  },
+  {
+    "query": "reddit discussion python",
+    "success": true,
+    "duration": 0.22,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "social",
+    "type": "new"
+  },
+  {
+    "query": "reddit avis chatgpt",
+    "success": true,
+    "duration": 0.36,
+    "apis_called": 0,
+    "apis_successful": 2,
+    "results_count": 2,
+    "category": "social",
+    "type": "new"
+  },
+  {
+    "query": "dev.to article javascript",
+    "success": true,
+    "duration": 1.34,
+    "apis_called": 0,
+    "apis_successful": 6,
+    "results_count": 6,
+    "category": "tech_new",
+    "type": "new"
+  },
+  {
+    "query": "huggingface llm model",
+    "success": true,
+    "duration": 0.26,
+    "apis_called": 0,
+    "apis_successful": 1,
+    "results_count": 1,
+    "category": "tech_new",
+    "type": "new"
+  },
+  {
+    "query": "formula 1 verstappen",
+    "success": true,
+    "duration": 0.18,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "sports_new",
+    "type": "new"
+  },
+  {
+    "query": "hockey nhl",
+    "success": true,
+    "duration": 0.08,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "sports_new",
+    "type": "new"
+  },
+  {
+    "query": "world bank gdp france",
+    "success": true,
+    "duration": 0.64,
+    "apis_called": 0,
+    "apis_successful": 2,
+    "results_count": 2,
+    "category": "finance_advanced",
+    "type": "new"
+  },
+  {
+    "query": "ecb euro taux",
+    "success": true,
+    "duration": 0.85,
+    "apis_called": 0,
+    "apis_successful": 1,
+    "results_count": 1,
+    "category": "finance_advanced",
+    "type": "new"
+  },
+  {
+    "query": "pexels photo nature",
+    "success": true,
+    "duration": 0.24,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "images",
+    "type": "new"
+  },
+  {
+    "query": "giphy gif cat",
+    "success": true,
+    "duration": 0.19,
+    "apis_called": 0,
+    "apis_successful": 2,
+    "results_count": 2,
+    "category": "images",
+    "type": "new"
+  },
+  {
+    "query": "spacex falcon launch",
+    "success": true,
+    "duration": 0.99,
+    "apis_called": 0,
+    "apis_successful": 3,
+    "results_count": 3,
+    "category": "space_new",
+    "type": "new"
+  },
+  {
+    "query": "iss space station",
+    "success": true,
+    "duration": 1.58,
+    "apis_called": 0,
+    "apis_successful": 4,
+    "results_count": 4,
+    "category": "space_new",
+    "type": "new"
+  },
+  {
+    "query": "vélo bike sharing paris",
+    "success": true,
+    "duration": 0.13,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "transport",
+    "type": "new"
+  },
+  {
+    "query": "tesla ev charge station",
+    "success": true,
+    "duration": 0.31,
+    "apis_called": 0,
+    "apis_successful": 1,
+    "results_count": 1,
+    "category": "transport",
+    "type": "new"
+  },
+  {
+    "query": "podcast tech",
+    "success": true,
+    "duration": 0.99,
+    "apis_called": 0,
+    "apis_successful": 2,
+    "results_count": 2,
+    "category": "audio",
+    "type": "new"
+  },
+  {
+    "query": "radio jazz stream",
+    "success": true,
+    "duration": 1.04,
+    "apis_called": 0,
+    "apis_successful": 1,
+    "results_count": 1,
+    "category": "audio",
+    "type": "new"
+  },
+  {
+    "query": "mit course free",
+    "success": true,
+    "duration": 1.11,
+    "apis_called": 0,
+    "apis_successful": 1,
+    "results_count": 1,
+    "category": "education_new",
+    "type": "new"
+  },
+  {
+    "query": "khan academy math",
+    "success": true,
+    "duration": 0.62,
+    "apis_called": 0,
+    "apis_successful": 1,
+    "results_count": 1,
+    "category": "education_new",
+    "type": "new"
+  },
+  {
+    "query": "jeu de société monopoly",
+    "success": true,
+    "duration": 0.3,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "culture",
+    "type": "new"
+  },
+  {
+    "query": "événement concert paris",
+    "success": true,
+    "duration": 0.26,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "culture",
+    "type": "new"
+  },
+  {
+    "query": "bitcoin prix",
+    "success": true,
+    "duration": 0.5,
+    "apis_called": 0,
+    "apis_successful": 3,
+    "results_count": 3,
+    "category": "crypto",
+    "type": "existing"
+  },
+  {
+    "query": "ethereum euro",
+    "success": true,
+    "duration": 0.51,
+    "apis_called": 0,
+    "apis_successful": 3,
+    "results_count": 3,
+    "category": "crypto",
+    "type": "existing"
+  },
+  {
+    "query": "actualités france",
+    "success": true,
+    "duration": 0.29,
+    "apis_called": 0,
+    "apis_successful": 2,
+    "results_count": 2,
+    "category": "news",
+    "type": "existing"
+  },
+  {
+    "query": "tech news AI",
+    "success": true,
+    "duration": 1.63,
+    "apis_called": 0,
+    "apis_successful": 5,
+    "results_count": 5,
+    "category": "news",
+    "type": "existing"
+  },
+  {
+    "query": "météo Paris",
+    "success": true,
+    "duration": 0.13,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "weather",
+    "type": "existing"
+  },
+  {
+    "query": "température Lyon",
+    "success": true,
+    "duration": 0.1,
+    "apis_called": 0,
+    "apis_successful": 0,
+    "results_count": 0,
+    "category": "weather",
+    "type": "existing"
+  },
+  {
+    "query": "recette pizza",
+    "success": true,
+    "duration": 0.11,
+    "apis_called": 0,
+    "apis_successful": 1,
+    "results_count": 1,
+    "category": "food",
+    "type": "existing"
+  },
+  {
+    "query": "cocktail mojito",
+    "success": true,
+    "duration": 0.6,
+    "apis_called": 0,
+    "apis_successful": 4,
+    "results_count": 4,
+    "category": "food",
+    "type": "existing"
+  },
+  {
+    "query": "film action 2024",
+    "success": true,
+    "duration": 0.24,
+    "apis_called": 0,
+    "apis_successful": 2,
+    "results_count": 2,
+    "category": "entertainment",
+    "type": "existing"
+  },
+  {
+    "query": "anime naruto",
+    "success": true,
+    "duration": 0.68,
+    "apis_called": 0,
+    "apis_successful": 2,
+    "results_count": 2,
+    "category": "entertainment",
+    "type": "existing"
+  }
+]
